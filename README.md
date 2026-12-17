@@ -1,4 +1,4 @@
-# Práctica 09
+# Práctica 09 · principal
 
 ## Qué es
 Práctica de Git y GitHub con ramas, un conflicto de fusión y .gitignore.
